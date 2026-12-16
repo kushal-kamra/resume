@@ -52,8 +52,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.2in}
 \setlength{\footskip}{5pt} % minimum required by fancyhdr
 
 \urlstyle{same}
@@ -74,7 +74,7 @@
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
-    {#1 \vspace{-2pt}}
+    {#1 \vspace{-3pt}}
   }
 }
 
@@ -181,7 +181,8 @@
       {Senior Software Engineer}{Dec 2021 -- Oct 2022}
       {Rupifi}{Remote/Chandigarh}
       \resumeItemListStart
-        \resumeItem{Contributed to the backend architecture and development of a greenfield payment product integrating an existing Payment Gateway and BNPL platform, with a focus on idempotency, high availability and fault tolerance.}
+        \resumeItem{Contributed to the backend design and development of a greenfield B2B payment gateway integrating Razorpay payment APIs with Rupifi's existing BNPL capabilities, enabling merchants to offer Buy Now, Pay Later options to their customers. Worked across third-party API integration, PostgreSQL data modelling, Go-based backend services, API contract design and unit testing as part of a three-engineer team.}
+        \resumeItem{Contributed to designing payment and service reliability mechanisms, including transaction-level idempotency keys propagated to Razorpay, stateless multi-instance services, PostgreSQL read/write separation using a primary database and read replicas, and exponential backoff with jitter for external integration failures. Incorporated API Gateway rate limiting to protect backend services from excessive incoming traffic.}
       \resumeItemListEnd
 
     \resumeSubheading
