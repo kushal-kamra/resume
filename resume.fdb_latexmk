@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797422569.90812 "resume.tex" "resume.pdf" "resume" 1797422570.5034 0
+["pdflatex"] 1797422974.27416 "resume.tex" "resume.pdf" "resume" 1797422974.88356 0
   "/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1136768653 3584 2d666ecf6d466d8b007246bc2f94d9da ""
@@ -103,8 +103,8 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1726751615.22453 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1726751609 8221430 47be6935fa31bfd6a10be727532188ac ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "resume.aux" 1797422570.41981 2545 e97bcca9f93866a74b723439b579a775 "pdflatex"
-  "resume.tex" 1797422569.21728 14018 c12a069bbac3e40f4c855fd257c7cf96 ""
+  "resume.aux" 1797422974.79668 2545 e97bcca9f93866a74b723439b579a775 "pdflatex"
+  "resume.tex" 1797422974.20307 14160 598a35efe944a6ce528ce63b357165d9 ""
   (generated)
   "resume.aux"
   "resume.log"
