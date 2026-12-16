@@ -5,7 +5,7 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -18,8 +18,13 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{tfrupee}
+\usepackage{accsupp}
 \input{glyphtounicode}
 
+
+% Rupee sign that still copies/parses as U+20B9
+\newcommand{\inr}{\BeginAccSupp{method=hex,unicode,ActualText=20B9}\rupee\EndAccSupp{}}
 
 %----------FONT OPTIONS----------
 % sans-serif
@@ -106,112 +111,137 @@
 \begin{document}
 
 %----------HEADING----------
-% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
-%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
-% \end{tabular*}
-
 \begin{center}
-    \textbf{\Huge \scshape Jake Ryan} \\ \vspace{1pt}
-    \small 123-456-7890 $|$ \href{mailto:x@x.com}{\underline{jake@su.edu}} $|$ 
-    \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/jake}} $|$
-    \href{https://github.com/...}{\underline{github.com/jake}}
+    \textbf{\Huge \scshape Kushal Kamra} \\ \vspace{1pt}
+    \small Hyderabad $|$ +91 9019061083 $|$
+    \href{mailto:kushalkamradev@gmail.com}{\underline{kushalkamradev@gmail.com}} $|$
+    \href{https://linkedin.com/in/kushalk}{\underline{linkedin.com/in/kushalk}}
 \end{center}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+    Senior Software Engineer with 7+ years of relevant software engineering experience building and scaling backend systems across FinTech, SaaS and consumer products. Specialised in backend architecture, distributed systems, cloud platforms and production engineering, with experience spanning greenfield development, legacy modernisation and business-critical systems. Proven track record of improving system reliability, performance and engineering efficiency while taking ownership of technical delivery and architectural decisions.
+    }}
+ \end{itemize}
+
+
+%-----------CAREER HIGHLIGHTS-----------
+\section{Career Highlights}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Technical leadership}{: Led technical execution for an engineering team of $\sim$8 engineers, combining hands-on development with architecture, code reviews and engineering practices.} \\
+     \textbf{Product \& platform ownership}{: Built and modernised business-critical systems, designed backend services and APIs, and translated complex business requirements into production solutions.} \\
+     \textbf{Scale \& impact}{: 150M+ production rows migrated $\cdot$ Up to 1,000 requests/minute $\cdot$ $\sim$5,000 business-loan applications/day $\cdot$ 5$\times$ reliability improvement $\cdot$ 93\% underwriting TAT reduction.} \\
+     \textbf{Founder experience}{: Co-founded two India-wide marketplaces, owning product, technology and business operations, reaching 5,000 DAU and \inr 15L peak monthly revenue.}
+    }}
+ \end{itemize}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: JavaScript, TypeScript, Go, SQL} \\
+     \textbf{Backend \& APIs}{: Node.js, REST APIs, Microservices, GraphQL, Socket.IO} \\
+     \textbf{Frontend}{: React} \\
+     \textbf{Databases}{: PostgreSQL, MongoDB, Redis, MySQL, Google BigQuery} \\
+     \textbf{Cloud \& Distributed Systems}{: AWS, Lambda, DynamoDB, Step Functions, Athena, Event-Driven Architecture, Distributed Systems} \\
+     \textbf{DevOps \& Observability}{: CI/CD, Jenkins, ELK Stack, Grafana, Monitoring, Logging} \\
+     \textbf{AI/LLM (Currently Learning)}{: LLM application development, RAG, tool/function calling, agentic workflows, AI-assisted software development}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {SDE3 $|$ Product \& Technical Lead}{Jun 2023 -- Oct 2026}
+      {THB}{Hyderabad}
+      \resumeItemListStart
+        \resumeItem{Owned end-to-end backend/product engineering delivery, translating ambiguous requirements into technical solutions, shaping architecture, designing APIs and data flows, driving testing and release readiness, and owning production outcomes with Product, QA, Operations and Customer Success.}
+        \resumeItem{Improved platform reliability 5$\times$ by re-architecting core services and refactoring legacy systems, while providing technical direction and conducting design/architecture reviews for a 3-engineer team.}
+        \resumeItem{Improved performance and throughput of core backend services through production monitoring, logging, debugging and targeted performance optimization.}
+        \resumeItem{Improved customer onboarding 3$\times$ by designing and building APIs, reusable templates and self-serve onboarding capabilities, accelerating new-customer activation and revenue realization.}
+        \resumeItem{Executed PostgreSQL partitioning and zero-downtime migrations across 150M+ row production tables, improving query performance and operational stability at scale.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Senior Software Engineer}{Dec 2021 -- Oct 2022}
+      {Rupifi}{Remote}
+      \resumeItemListStart
+        \resumeItem{Contributed to the backend architecture and development of a greenfield payment product integrating an existing Payment Gateway and BNPL platform, with a focus on idempotency, high availability and fault tolerance.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Senior Software Engineer $|$ Product Engineering}{Sep 2020 -- Nov 2021}
+      {FreeAgentCRM}{Remote}
+      \resumeItemListStart
+        \resumeItem{Designed and built an end-to-end backend EDI integration and APIs enabling customers to export daily CRM data in specified formats for integration with external ERP platforms.}
+        \resumeItem{Designed and built a reusable plugin framework that packaged customer-specific CRM data models and workflows into installable configurations, reducing applicable CRM setup effort from several days to $\sim$5 minutes and enabling a new revenue model.}
+        \resumeItem{Designed and built a Sandbox environment mirroring configured CRM instances, enabling customers and Customer Success teams to safely test configuration changes before production rollout.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineer III}{Oct 2019 -- Apr 2020}
+      {Vahan.ai (Y Combinator)}{Bengaluru}
+      \resumeItemListStart
+        \resumeItem{Built a React-based hiring PWA from scratch, integrating existing backend APIs and managing hosting to migrate conversations from WhatsApp and serve $\sim$10--20K users/day, expanding conversation capacity and contributing to a 10$\times$ improvement in customer conversion.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Engineering Lead $|$ Technical Leadership}{Jun 2018 -- Aug 2019}
+      {FlexiLoans}{Mumbai}
+      \resumeItemListStart
+        \resumeItem{Provided technical leadership for an $\sim$8-engineer team, allocating work, conducting code/design/architecture reviews, mentoring engineers, participating in hiring and establishing development standards while remaining hands-on.}
+        \resumeItem{Automated manual underwriting workflows by building bank-statement/financial-data analysis, underwriting rules and automated rejection services, reducing underwriting TAT by 93\% for a platform processing up to $\sim$5,000 business-loan applications/day.}
+        \resumeItem{Contributed to the technical implementation of a live monolith-to-microservices rewrite, enabling independently evolving financial-services workflows while maintaining production operations.}
+        \resumeItem{Scaled escrow account creation, loan disbursal and EMI repayment services to handle up to 1,000 requests/minute.}
+        \resumeItem{Implemented AWS security practices supporting ISO 27001 certification and protection of PII for RBI compliance requirements.}
+        \resumeItem{Improved engineering quality and delivery velocity by introducing structured OKRs, sprint practices, CI/CD and Jira workflows for the team.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Co-Founder $|$ Product \& Technology}{Feb 2015 -- Mar 2018}
+      {MyDhaba.in}{Mumbai}
+      \resumeItemListStart
+        \resumeItem{Co-founded and operated two India-wide marketplaces across niche organic products and the building-construction ecosystem, owning product direction, technology decisions and business operations.}
+        \resumeItem{Built and scaled the marketplaces from 0-to-1 using WordPress/WooCommerce and an extensible plugin ecosystem, reaching 5,000 DAU, 50--150 daily orders, thousands of SKUs and 50+ brands, with peak monthly revenue of \inr 15L.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {SAP ABAP Developer}{Jun 2011 -- Jan 2015}
+      {Vistex}{Mumbai}
+      \resumeItemListStart
+        \resumeItem{Early enterprise software development experience, working on SAP ABAP-based business applications.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------OPEN SOURCE-----------
+\section{Open-Source Contributions}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {iSpirit and E-Gov Foundation}{April 2020}
+      {Open-source contributor}{Bengaluru}
+      \resumeItemListStart
+        \resumeItem{Contributed in ePass feature/integration in Aarogya Setu for goods \& people movement in COVID lockdown.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
 
 
 %-----------EDUCATION-----------
 \section{Education}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {Southwestern University}{Georgetown, TX}
-      {Bachelor of Arts in Computer Science, Minor in Business}{Aug. 2018 -- May 2021}
-    \resumeSubheading
-      {Blinn College}{Bryan, TX}
-      {Associate's in Liberal Arts}{Aug. 2014 -- May 2018}
+      {K. K. Wagh Institute of Engineering, University of Pune}{2011}
+      {B.E. Computer Science, First Class}{}
   \resumeSubHeadingListEnd
-
-
-%-----------EXPERIENCE-----------
-\section{Experience}
-  \resumeSubHeadingListStart
-
-    \resumeSubheading
-      {Undergraduate Research Assistant}{June 2020 -- Present}
-      {Texas A\&M University}{College Station, TX}
-      \resumeItemListStart
-        \resumeItem{Developed a REST API using FastAPI and PostgreSQL to store data from learning management systems}
-        \resumeItem{Developed a full-stack web application using Flask, React, PostgreSQL and Docker to analyze GitHub data}
-        \resumeItem{Explored ways to visualize GitHub collaboration in a classroom setting}
-      \resumeItemListEnd
-      
-% -----------Multiple Positions Heading-----------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
-
-    \resumeSubheading
-      {Information Technology Support Specialist}{Sep. 2018 -- Present}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Communicate with managers to set up campus computers used on campus}
-        \resumeItem{Assess and troubleshoot computer problems brought by students, faculty and staff}
-        \resumeItem{Maintain upkeep of computers, classroom equipment, and 200 printers across campus}
-    \resumeItemListEnd
-
-    \resumeSubheading
-      {Artificial Intelligence Research Assistant}{May 2019 -- July 2019}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Explored methods to generate video game dungeons based off of \emph{The Legend of Zelda}}
-        \resumeItem{Developed a game in Java to test the generated dungeons}
-        \resumeItem{Contributed 50K+ lines of code to an established codebase via Git}
-        \resumeItem{Conducted  a human subject study to determine which video game dungeon generation technique is enjoyable}
-        \resumeItem{Wrote an 8-page paper and gave multiple presentations on-campus}
-        \resumeItem{Presented virtually to the World Conference on Computational Intelligence}
-      \resumeItemListEnd
-
-  \resumeSubHeadingListEnd
-
-
-%-----------PROJECTS-----------
-\section{Projects}
-    \resumeSubHeadingListStart
-      \resumeProjectHeading
-          {\textbf{Gitlytics} $|$ \emph{Python, Flask, React, PostgreSQL, Docker}}{June 2020 -- Present}
-          \resumeItemListStart
-            \resumeItem{Developed a full-stack web application using with Flask serving a REST API with React as the frontend}
-            \resumeItem{Implemented GitHub OAuth to get data from user’s repositories}
-            \resumeItem{Visualized GitHub data to show collaboration}
-            \resumeItem{Used Celery and Redis for asynchronous tasks}
-          \resumeItemListEnd
-      \resumeProjectHeading
-          {\textbf{Simple Paintball} $|$ \emph{Spigot API, Java, Maven, TravisCI, Git}}{May 2018 -- May 2020}
-          \resumeItemListStart
-            \resumeItem{Developed a Minecraft server plugin to entertain kids during free time for a previous job}
-            \resumeItem{Published plugin to websites gaining 2K+ downloads and an average 4.5/5-star review}
-            \resumeItem{Implemented continuous delivery using TravisCI to build the plugin upon new a release}
-            \resumeItem{Collaborated with Minecraft server administrators to suggest features and get feedback about the plugin}
-          \resumeItemListEnd
-    \resumeSubHeadingListEnd
-
-
-
-%
-%-----------PROGRAMMING SKILLS-----------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: Java, Python, C/C++, SQL (Postgres), JavaScript, HTML/CSS, R} \\
-     \textbf{Frameworks}{: React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI} \\
-     \textbf{Developer Tools}{: Git, Docker, TravisCI, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
-     \textbf{Libraries}{: pandas, NumPy, Matplotlib}
-    }}
- \end{itemize}
 
 
 %-------------------------------------------
