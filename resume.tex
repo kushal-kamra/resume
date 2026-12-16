@@ -172,6 +172,7 @@
         \resumeItem{Improved performance and throughput of core backend services through production monitoring, logging, debugging and targeted performance optimization.}
         \resumeItem{Improved customer onboarding 3$\times$ by designing and building APIs, reusable templates and self-serve onboarding capabilities, accelerating new-customer activation and revenue realization.}
         \resumeItem{Designed and executed a zero-downtime PostgreSQL partitioning and migration strategy across multiple high-volume production tables serving multiple tenants, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times across migrated tables from approximately one minute to a few seconds through partition pruning.}
+        \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K--\$2K (87--93\%) by designing an incremental, SQL-driven preprocessing pipeline. Introduced reusable and rule-specific pre-aggregations, timestamp-based processing, selective materialisation and query consolidation. Implemented execution tracking and compensating aggregation to support safe recovery and prevent downstream rule execution on incomplete data.}
       \resumeItemListEnd
 
     \resumeSubheading
