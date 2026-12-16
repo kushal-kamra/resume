@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797414781.99102 "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" "resume.pdf" "resume" 1797414782.55604 0
-  "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" 1797414781.21042 12720 72c25a55712492b184ac0a536f5d808a ""
+["pdflatex"] 1797420843.7901 "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" "resume.pdf" "resume" 1797420844.34605 0
+  "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" 1797420843.61667 13430 817b813eb7dcd33517d23ca8303f967c ""
   "/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1136768653 3584 2d666ecf6d466d8b007246bc2f94d9da ""
@@ -90,6 +90,7 @@
   "/usr/local/texlive/2024/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty" 1665067230 13815 760b0c02f691ea230f5359c4e1de23a7 ""
   "/usr/local/texlive/2024/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def" 1708463273 30006 3d512c0edd558928ddea1690180ef77e ""
   "/usr/local/texlive/2024/texmf-dist/tex/latex/marvosym/marvosym.sty" 1333989323 9393 ceaf2ea8eb2c81fdb168323fc5fffc89 ""
+  "/usr/local/texlive/2024/texmf-dist/tex/latex/needspace/needspace.sty" 1364856750 852 0e34dbb72efc69fa07602405ad95585e ""
   "/usr/local/texlive/2024/texmf-dist/tex/latex/preprint/fullpage.sty" 1137110595 2789 05b418f78b224ec872f5b11081138605 ""
   "/usr/local/texlive/2024/texmf-dist/tex/latex/refcount/refcount.sty" 1576624809 9878 9e94e8fa600d95f9c7731bb21dfb67a4 ""
   "/usr/local/texlive/2024/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty" 1657483315 9714 ba3194bd52c8499b3f1e3eb91d409670 ""
@@ -103,8 +104,8 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1726751615.22453 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1726751609 8221430 47be6935fa31bfd6a10be727532188ac ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "resume.aux" 1797414782.47819 2545 1a1ddec03db26105c72e46e37ca15bd3 "pdflatex"
-  "resume.tex" 1797414781.21042 12720 72c25a55712492b184ac0a536f5d808a ""
+  "resume.aux" 1797420844.26859 2545 e97bcca9f93866a74b723439b579a775 "pdflatex"
+  "resume.tex" 1797420843.61667 13430 817b813eb7dcd33517d23ca8303f967c ""
   (generated)
   "resume.aux"
   "resume.log"

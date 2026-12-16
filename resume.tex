@@ -9,6 +9,7 @@
 
 \usepackage[T1]{fontenc} % provides bold small caps for the name
 \usepackage{latexsym}
+\usepackage{needspace}
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage{marvosym}
@@ -78,6 +79,7 @@
 }
 
 \newcommand{\resumeSubheading}[4]{
+  \needspace{4\baselineskip}% keep a heading with its first bullet
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
@@ -138,7 +140,7 @@
     \small{\item{
      \textbf{Technical leadership}{: Led technical execution for an engineering team of $\sim$8 engineers, combining hands-on development with architecture, code reviews and engineering practices.} \\
      \textbf{Product \& platform ownership}{: Built and modernised business-critical systems, designed backend services and APIs, and translated complex business requirements into production solutions.} \\
-     \textbf{Scale \& impact}{: 150M+ production rows migrated $\cdot$ Up to 1,000 requests/minute $\cdot$ $\sim$5,000 business-loan applications/day $\cdot$ 5$\times$ reliability improvement $\cdot$ 93\% underwriting TAT reduction.} \\
+     \textbf{Scale \& impact}{: 150M+ production rows migrated $\cdot$ 87--93\% BigQuery data-access cost reduction $\cdot$ Up to 1,000 requests/minute $\cdot$ $\sim$5,000 business-loan applications/day $\cdot$ 93\% underwriting TAT reduction.} \\
      \textbf{Entrepreneurship}{: Co-founded and scaled two India-wide marketplaces, reaching 5,000 DAU and ₹15L peak monthly sales revenue.}
     }}
  \end{itemize}
@@ -149,12 +151,12 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Languages}{: JavaScript, TypeScript, Go, SQL} \\
-     \textbf{Backend \& APIs}{: Node.js, REST APIs, Microservices, GraphQL, Socket.IO} \\
+     \textbf{Backend Engineering}{: Node.js, REST APIs, Microservices, Event-Driven Architecture, Distributed Systems, API Integrations, GraphQL, Socket.IO} \\
      \textbf{Frontend}{: React} \\
-     \textbf{Databases}{: PostgreSQL, MongoDB, Redis, MySQL, Google BigQuery} \\
-     \textbf{Cloud \& Distributed Systems}{: AWS, Lambda, DynamoDB, Step Functions, Athena, Event-Driven Architecture, Distributed Systems} \\
-     \textbf{DevOps \& Observability}{: CI/CD, Jenkins, ELK Stack, Grafana, Monitoring, Logging} \\
-     \textbf{AI/LLM (Currently Learning)}{: LLM application development, RAG, tool/function calling, agentic workflows, AI-assisted software development}
+     \textbf{Databases \& Data Processing}{: PostgreSQL, MySQL, MongoDB, Redis, Google BigQuery, SQL Optimisation, Database Partitioning} \\
+     \textbf{Cloud \& AWS Services}{: AWS, EC2, S3, RDS, Athena, Lambda, SQS, DynamoDB, Step Functions, Secrets Manager, CloudWatch; GCP BigQuery} \\
+     \textbf{Observability \& Delivery}{: Grafana, CloudWatch, Monitoring, Logging, CI/CD, Jenkins} \\
+     \textbf{AI/LLM (Learning)}{: RAG, LLM Application Development, Tool/Function Calling, Agentic Workflows}
     }}
  \end{itemize}
 
@@ -167,12 +169,12 @@
       {SDE3 $|$ Product \& Technical Lead}{Jun 2023 -- Oct 2026}
       {THB}{Remote/Hyderabad}
       \resumeItemListStart
-        \resumeItem{Owned end-to-end backend/product engineering delivery, translating ambiguous requirements into technical solutions, shaping architecture, designing APIs and data flows, driving testing and release readiness, and owning production outcomes with Product, QA, Operations and Customer Success.}
-        \resumeItem{Improved platform reliability 5$\times$ by re-architecting core services and refactoring legacy systems, while providing technical direction and conducting design/architecture reviews for a 3-engineer team.}
-        \resumeItem{Improved performance and throughput of core backend services through production monitoring, logging, debugging and targeted performance optimization.}
-        \resumeItem{Improved customer onboarding 3$\times$ by designing and building APIs, reusable templates and self-serve onboarding capabilities, accelerating new-customer activation and revenue realization.}
-        \resumeItem{Designed and executed a zero-downtime PostgreSQL partitioning and migration strategy across multiple high-volume production tables serving multiple tenants, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times across migrated tables from approximately one minute to a few seconds through partition pruning.}
+        \resumeItem{Owned backend engineering and production outcomes for a business-critical customer engagement platform comprising 20+ independently deployed microservices across customer-hosted and cloud environments. Led technical design, development, code reviews, production troubleshooting and engineering execution.}
+        \resumeItem{Owned reliability engineering across application, database, service-integration and background-processing layers. Personally diagnosed and resolved recurring production failures through Node.js resource optimisation, SQL and index tuning, asynchronous processing, improved exception handling and operational observability. Reduced observed client-level production failures from at least daily occurrences to approximately weekly or less while supporting client growth from roughly 10--20 to 70--100.}
+        \resumeItem{Designed and executed a zero-downtime PostgreSQL partitioning and migration strategy across multiple high-volume production tables, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times from approximately one minute to a few seconds through partition pruning.}
         \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K--\$2K (87--93\%) by designing an incremental, SQL-driven preprocessing pipeline. Introduced reusable and rule-specific pre-aggregations, timestamp-based processing, selective materialisation and query consolidation. Implemented execution tracking and compensating aggregation to support safe recovery and prevent downstream rule execution on incomplete data.}
+        \resumeItem{Designed and built a reusable, configuration-driven serverless ETL and CRM integration framework using AWS Step Functions, Lambda and DynamoDB. Enabled configurable API contracts, authentication, payload mapping and per-endpoint batch sizes, with credentials secured in AWS Secrets Manager and error-specific retries and workflow recovery. Validated end-to-end against customer-provided CRM sandbox APIs.}
+        \resumeItem{Improved customer onboarding 3$\times$ by designing and building APIs, reusable templates and self-service onboarding capabilities, accelerating customer activation and revenue realisation.}
       \resumeItemListEnd
 
     \resumeSubheading
