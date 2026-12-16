@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797393315.65828 "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" "resume.pdf" "resume" 1797393316.2296 0
-  "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" 1797393315.45631 11851 19c69433e349ce401e99c743b8e44c27 ""
+["pdflatex"] 1797394049.77238 "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" "resume.pdf" "resume" 1797394050.36646 0
+  "/Users/kushalkamra/Desktop/coding challenges/resume/resume.tex" 1797394049.54326 11904 99b22e80fdaac5378b7981d05cac82c7 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/jknappen/ec/ecbx1000.tfm" 1136768653 3584 2d666ecf6d466d8b007246bc2f94d9da ""
@@ -103,8 +103,8 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1726751615.22453 5467645 128b85b7cde5f5edc5cb7f1dd7ff8736 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1726751609 8221430 47be6935fa31bfd6a10be727532188ac ""
   "/usr/local/texlive/2024/texmf.cnf" 1710266656 577 e590dabc9e28c5b61546e15f63eebcdf ""
-  "resume.aux" 1797393316.15313 2545 7509f306ccd4f42a5d2ea86c7671caeb "pdflatex"
-  "resume.tex" 1797393315.45631 11851 19c69433e349ce401e99c743b8e44c27 ""
+  "resume.aux" 1797394050.28862 2545 6685aa0b829c11cfb349e18e789ea64b "pdflatex"
+  "resume.tex" 1797394049.54326 11904 99b22e80fdaac5378b7981d05cac82c7 ""
   (generated)
   "resume.aux"
   "resume.log"
