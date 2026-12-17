@@ -154,8 +154,8 @@
      \textbf{Backend Engineering}{: Node.js, REST APIs, Microservices, Event-Driven Architecture, Distributed Systems, API Integrations, GraphQL, Socket.IO} \\
      \textbf{Frontend}{: React} \\
      \textbf{Databases \& Data Processing}{: PostgreSQL, MySQL, MongoDB, Redis, Google BigQuery, SQL Optimisation, Database Partitioning} \\
-     \textbf{Cloud \& AWS Services}{: AWS, EC2, S3, RDS, Athena, Lambda, SQS, DynamoDB, Step Functions, Secrets Manager, CloudWatch; GCP BigQuery} \\
-     \textbf{Observability \& Delivery}{: Grafana, CloudWatch, Monitoring, Logging, CI/CD, Jenkins} \\
+     \textbf{Cloud Platforms}{: AWS (EC2, S3, RDS, Athena, Lambda, SQS, DynamoDB, Step Functions, Secrets Manager), GCP (BigQuery)} \\
+     \textbf{Observability \& Delivery}{: Grafana, CloudWatch, Monitoring, Logging, CI/CD, Jenkins}
      \textbf{AI/LLM (Learning)}{: RAG, LLM Application Development, Tool/Function Calling, Agentic Workflows}
     }}
  \end{itemize}
@@ -170,8 +170,8 @@
       {THB}{Remote/Hyderabad}
       \resumeItemListStart
         \resumeItem{Owned backend engineering and production outcomes for a business-critical customer engagement platform comprising 20+ independently deployed microservices across customer-hosted and cloud environments. Led technical design, development, code reviews, production troubleshooting and engineering execution.}
-        \resumeItem{Owned reliability engineering across application, database, service-integration and background-processing layers. Personally diagnosed and resolved recurring production failures through Node.js resource optimisation, SQL and index tuning, asynchronous processing, improved exception handling and operational observability. Reduced observed client-level production failures from at least daily occurrences to approximately weekly or less while supporting client growth from roughly 10--20 to 70--100.}
-        \resumeItem{Designed and executed a zero-downtime PostgreSQL partitioning and migration strategy across multiple high-volume production tables, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times from approximately one minute to a few seconds through partition pruning.}
+        \resumeItem{Owned reliability engineering across application, database, service-integration and background-processing layers. Personally diagnosed and resolved recurring production failures through Node.js resource optimisation, SQL and index tuning, asynchronous processing, improved exception handling and operational observability. Reduced observed client-level production failures from at least daily to approximately weekly or less, while the client base grew from roughly 10-20 to 70-100.}
+        \resumeItem{Designed and executed a PostgreSQL partitioning and migration strategy without user-visible service interruption across multiple high-volume production tables, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times from approximately one minute to a few seconds through partition pruning.}
         \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K--\$2K (87--93\%) by designing an incremental, SQL-driven preprocessing pipeline. Introduced reusable and rule-specific pre-aggregations, timestamp-based processing, selective materialisation and query consolidation. Implemented execution tracking and compensating aggregation to support safe recovery and prevent downstream rule execution on incomplete data.}
         \resumeItem{Designed and built a reusable, configuration-driven serverless ETL and CRM integration framework using AWS Step Functions, Lambda and DynamoDB. Enabled configurable API contracts, authentication, payload mapping and per-endpoint batch sizes, with credentials secured in AWS Secrets Manager and error-specific retries and workflow recovery. Validated end-to-end against customer-provided CRM sandbox APIs.}
       \resumeItemListEnd
@@ -188,7 +188,7 @@
       {Senior Software Engineer $|$ Product Engineering}{Sep 2020 -- Nov 2021}
       {FreeAgentCRM}{Remote/Chandigarh}
       \resumeItemListStart
-        \resumeItem{Designed and built a configurable, serverless EDI integration using scheduled AWS Lambda execution to extract daily incremental CRM data using timestamp-based filtering, generate customer-specific export files and deliver them to configurable directories on customer-hosted FTP servers for downstream ERP integration.}
+        \resumeItem{Designed and built a configurable, serverless EDI integration using scheduled AWS Lambda execution to extract daily incremental CRM data using timestamp-based filtering, generate customer-specific export files and deliver them to configurable directories on customer FTP servers for downstream ERP integration.}
         \resumeItem{Proposed the architecture and co-developed a reusable, industry-specific CRM plugin framework that packaged configurable data models, CRM hooks and rule-engine configurations into installable templates. Enabled single-click provisioning of sandbox and production CRM environments, reducing customer-specific setup effort from several days to approximately five minutes. Delivered as part of a three-engineer team.}
       \resumeItemListEnd
 
@@ -196,7 +196,7 @@
       {Software Engineer III}{Oct 2019 -- Apr 2020}
       {Vahan.ai (Y Combinator)}{Bengaluru}
       \resumeItemListStart
-        \resumeItem{Built a React-based hiring PWA from scratch, integrating existing backend APIs and managing hosting to migrate conversations from WhatsApp and serve $\sim$10--20K users/day, expanding conversation capacity and contributing to a 10$\times$ improvement in customer conversion.}
+        \resumeItem{Built and deployed a React-based hiring PWA from scratch, integrating existing backend APIs to continue recruiter-candidate conversations from WhatsApp to a dedicated platform. Supported approximately 10-20K users/day and contributed to a 10$\times$ improvement in customer conversion.}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -236,7 +236,7 @@
       {iSpirit and E-Gov Foundation}{April 2020}
       {Open-source contributor}{Bengaluru}
       \resumeItemListStart
-        \resumeItem{Contributed in ePass feature/integration in Aarogya Setu for goods \& people movement in COVID lockdown.}
+        \resumeItem{Contributed to the ePass feature/integration in Aarogya Setu, supporting the movement of people and goods during COVID-19 lockdowns.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
