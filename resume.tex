@@ -52,8 +52,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.6in}
-\addtolength{\textheight}{1.2in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.3in}
 \setlength{\footskip}{5pt} % minimum required by fancyhdr
 
 \urlstyle{same}
@@ -79,7 +79,7 @@
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \needspace{4\baselineskip}% keep a heading with its first bullet
+  \needspace{3\baselineskip}% keep a heading with its first bullet
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
@@ -129,7 +129,7 @@
 \section{Professional Summary}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-    Senior Backend Engineer with 7+ years of experience building and scaling modern backend systems, backed by a 15-year professional career spanning enterprise software engineering, technology-led entrepreneurship and technical leadership. Experienced in designing and operating business-critical platforms across FinTech, SaaS and consumer products, with strengths in backend architecture, distributed systems, database engineering and production ownership.
+    Senior Backend Engineer with 7+ years of experience building and scaling modern backend systems, and a broader 15-year career spanning enterprise software engineering, technology-led entrepreneurship and technical leadership. Experienced in designing and operating business-critical platforms across FinTech, SaaS and consumer products, with strengths in backend architecture, distributed systems, database engineering and production ownership.
     }}
  \end{itemize}
 
@@ -140,7 +140,7 @@
     \small{\item{
      \textbf{Technical leadership}{: Led technical execution for an engineering team of $\sim$8 engineers, combining hands-on development with architecture, code reviews and engineering practices.} \\
      \textbf{Product \& platform ownership}{: Built and modernised business-critical systems, designed backend services and APIs, and translated complex business requirements into production solutions.} \\
-     \textbf{Scale \& impact}{: 150M+ production rows migrated $\cdot$ 87-93\% BigQuery data-access cost reduction $\cdot$ Up to 1,000 requests/minute $\cdot$ $\sim$5,000 business-loan applications/day $\cdot$ 93\% underwriting TAT reduction.} \\
+     \textbf{Scale \& impact}{: 150M+ production rows migrated $\cdot$ $\sim$90\% BigQuery data-access cost reduction $\cdot$ Up to 1,000 requests/minute $\cdot$ $\sim$5,000 business-loan applications/day $\cdot$ 93\% underwriting TAT reduction.} \\
      \textbf{Entrepreneurship}{: Co-founded and scaled two India-wide marketplaces, reaching 5,000 DAU and ₹15L peak monthly sales revenue.}
     }}
  \end{itemize}
@@ -172,7 +172,7 @@
         \resumeItem{Owned backend engineering and production outcomes for a business-critical customer engagement platform comprising 20+ independently deployed microservices across customer-hosted and cloud environments. Led technical design, development, code reviews, production troubleshooting and engineering execution.}
         \resumeItem{Owned reliability engineering across application, database, service-integration and background-processing layers. Personally diagnosed and resolved recurring production failures through Node.js resource optimisation, SQL and index tuning, asynchronous processing, improved exception handling and operational observability. Reduced observed client-level production failures from at least daily to approximately weekly or less, while the client base grew from roughly 10-20 to 70-100.}
         \resumeItem{Designed and executed a PostgreSQL partitioning and migration strategy without user-visible service interruption across multiple high-volume production tables, with individual tables exceeding 150M rows. Introduced monthly timestamp-based RANGE partitioning, transactional dual writes, monthly transactional backfills and automated partition provisioning, reducing read-query execution times from approximately one minute to a few seconds through partition pruning.}
-        \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K-\$2K (87-93\%) by designing an incremental, SQL-driven preprocessing pipeline. Introduced reusable and rule-specific pre-aggregations, timestamp-based processing, selective materialisation and query consolidation. Implemented execution tracking and compensating aggregation to support safe recovery and prevent downstream rule execution on incomplete data.}
+        \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K-\$2K ($\sim$90\%) by designing an incremental, SQL-driven preprocessing pipeline. Introduced reusable and rule-specific pre-aggregations, timestamp-based processing, selective materialisation and query consolidation. Implemented execution tracking and compensating aggregation to support safe recovery and prevent downstream rule execution on incomplete data.}
         \resumeItem{Designed and built a reusable, configuration-driven serverless ETL and CRM integration framework using AWS Step Functions, Lambda and DynamoDB. Enabled configurable API contracts, authentication, payload mapping and per-endpoint batch sizes, with credentials secured in AWS Secrets Manager and error-specific retries and workflow recovery. Validated end-to-end against customer-provided CRM sandbox APIs.}
       \resumeItemListEnd
 
@@ -196,7 +196,7 @@
       {Software Engineer III}{Oct 2019 - Apr 2020}
       {Vahan.ai (Y Combinator)}{Bengaluru}
       \resumeItemListStart
-        \resumeItem{Built and deployed a React-based hiring PWA from scratch, integrating existing backend APIs to continue recruiter-candidate conversations from WhatsApp to a dedicated platform. Supported approximately 10-20K users/day and contributed to a 10$\times$ improvement in customer conversion.}
+        \resumeItem{Built and deployed a React-based hiring PWA from scratch, integrating existing backend APIs to let recruiters and candidates continue WhatsApp-initiated conversations through a WhatsApp-like web interface. Reduced reliance on WhatsApp messaging quotas and template-approval constraints, supporting approximately 10-20K users/day and contributing to a 10$\times$ improvement in customer conversion.}
       \resumeItemListEnd
 
     \resumeSubheading
