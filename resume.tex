@@ -175,10 +175,10 @@
       {SDE3 $|$ Product \& Technical Lead}{Jun 2023 - Oct 2026}
       {THB}{Remote/Hyderabad}
       \resumeItemListStart
-        \resumeItem{Owned backend engineering and production outcomes for a business-critical customer engagement platform comprising 20+ independently deployed microservices across customer-hosted and cloud environments. Led technical design, Node.js development, code reviews and production operations, with Go used in some of the backend services.}
-        \resumeItem{Improved platform reliability by diagnosing and resolving recurring failures across Node.js services, PostgreSQL, integrations and background processing. Reduced observed client-level production failures from at least daily to approximately weekly or less, while the client base grew from roughly 10-20 to 70-100.}
+        \resumeItem{Owned the backend of a revenue-generating platform for large healthcare clients, offered as multi-tenant SaaS on AWS and as dedicated deployments on Azure, GCP and on-prem. Led design, Node.js development (some Go), code reviews and production support.}
+        \resumeItem{Cut client-facing production failures by over 80\% while the client base grew about 5x, by diagnosing and fixing recurring issues across backend services, databases, integrations and background jobs.}
         \resumeItem{Designed and executed a PostgreSQL partitioning and migration strategy across multiple production tables exceeding 150M rows each. Introduced monthly RANGE partitioning, transactional dual writes and backfills, reducing read-query execution times from approximately one minute to a few seconds without user-visible service interruption.}
-        \resumeItem{Reduced actual monthly Google BigQuery data-access costs from approximately \$15K to \$1K--\$2K ($\sim$90\%) by building an incremental SQL preprocessing pipeline with reusable pre-aggregations, selective materialisation and safe recovery mechanisms.}
+        \resumeItem{Cut monthly Google BigQuery costs by $\sim$90\% (about \$15K to \$1K--\$2K) by building a pipeline that pre-computes reusable aggregates, processes only new data and recovers safely from failures.}
         \resumeItem{Built a reusable serverless ETL and CRM integration framework using AWS Step Functions, Lambda and DynamoDB, with configurable API contracts, authentication, payload mapping, Secrets Manager credentials and error-specific retries. Validated the framework end-to-end against customer CRM sandbox APIs.}
       \resumeItemListEnd
 
